@@ -1,0 +1,232 @@
+:root{
+  scroll-behavior: smooth;
+}
+
+body,html{
+    
+  font-family: Roboto Mono, monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*MODIFICA LOS ESPACIOS DE LA PANTALLA CON EL TEXTO*/
+.contenedor{
+  width: 90%;
+  max-width: 1200px;
+  overflow: hidden;
+  margin: auto;
+  padding: 60px 0;
+}
+
+/*CONTROLA LA VISTA DE LA "PORTADA", LO PRIMERO QUE SE VE AL INGRESAR A LA PAGINA*/
+header{
+  min-width: 70vh;
+  background-image: linear-gradient(to top, rgba(251, 194, 235, 0.404) 0%, rgba(166, 192, 238, 0.404) 100%), url(../Grupal_page/title-logic.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  
+}
+
+/*MANEJA LA VISUALIZACION DEL TITULO Y SUBTITULOS*/
+.head {
+  padding: 80px 10px; /* tenia 70px 10 px*/
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  text-align: center; 
+}
+
+/*MODIFICA LA POSICION DEL ICONO DE MENU*/
+.menu{
+  position: fixed;
+  top: 0;
+  right: 0;
+  padding: 10px 10px;
+  background: #fff;
+}
+
+.menu-navegacion{
+  position: fixed;
+  top: 0;
+  right: 0;
+  padding: 10px 10px;
+  width: 25vw;
+  height: 100%;
+  background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  transition: transform .3s ease-in-out;
+  transform: translate(110%);
+  box-shadow: 0 0 6px rgba(0, 0, 0, .5);
+}
+
+/*hace que aparezca el menu-navegacion*/
+.spread{
+  transform: translate(0); 
+}
+
+/*MODIFICA EL TITULO DEL INICIO*/
+.titulo{
+  font-size: 60px;
+  margin-bottom: 15px;
+  align-items: center;
+}
+
+/*ACTIVA LA COLUMNA*/
+.intro-grid{
+  display: flex;
+  align-items: center;
+  gap: 70px; /*espacio entre la imagen y el texto*/
+  padding: 20px;
+}
+.intro-imagen img{
+  width: 100%;
+  max-width: 350px;
+  display: block;
+}
+.intro-contenido{
+  background-color: #d6b091;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.00);
+}
+@media (max-width: 8px){
+  .intro-grid{
+    flex-direction: column;
+    text-align: center;
+  }
+ .intro-imagen img{
+  max-width: 350px;
+ }
+}
+
+/*FORMATO "CAPSULAS"/TARJETAS DE LOS SUBTITULOS REGLAS, ECT*/
+.card{
+  background-color: #d6b091;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.00);
+  margin-bottom: 40px;  
+}
+/*NO HACE NADA?*/
+.copy{
+  font-weight: 300;
+  font-size: 25px;
+}
+
+/*MODIFICA A LA UNICA CLASE SUBTITULO (VIDEO)*/
+.subtitulo{
+  text-align: center;
+  font-weight: 300;
+  color: #9f8ad0;
+  margin-bottom: 40px;
+  font-size: 50px;
+
+}
+/*MANEJA EL LAYOUT DE ESTA SECCION?*/
+.contenedor-servicio{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/*MOVIMIENTO DE LOS  BLOQUES DE SUBTITULO */
+.badge {
+  display: inline-block;
+  background-color: #a1792f; 
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.3px;
+}
+.badge {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+
+/* PARTE DEL VIDEO*/
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+.video-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+}
+
+/*VISTA DEL PIE DE PAGINA*/
+.footer{
+  background: #250e5a;
+  padding-bottom: 80px ; /*debe ser de 0.1px para que la division no colpase con la ventana de la pagina*/
+
+}
+.footer-content{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+.contact-us{
+  width: 40%;
+  color: #9f8ad0;
+}
+.marca-de-agua{
+  font-weight: 500;
+  font-size: 40px;
+}
+.marca-de-agua+p{
+  font-weight: 500;
+}
+.asistencia-virtual{
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+}
+.icono-asistencia{
+  display: inline-block;
+  margin-left: 20px;
+  width: 60px;
+  height: 60px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  text-align: center;
+  color: azure;
+}
+.icono-asistencia:hover{
+  background: #fff;
+  color: rgb(16, 46, 36);
+} 
+.icono-asistencia i{
+  font-size: 30px;
+  line-height: 60px;
+}
+.line{
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 2px;
+  background: #fff;
+  margin-bottom: 60px;
+}
